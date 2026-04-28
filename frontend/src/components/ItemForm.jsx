@@ -9,6 +9,7 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
       description: "",
       imageUrl: "",
       discountPercentage: "",
+      serialNumber: "",
     }
   );
 
@@ -67,6 +68,9 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         max="100"
         placeholder="e.g. 10"
       />
+
+      <label>Serial Number</label>
+      <input name="serialNumber" value={formData.serialNumber} onChange={handleChange} required />
 
       <button className="btn primary" type="submit">{submitText}</button>
     </form>

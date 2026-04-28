@@ -33,7 +33,11 @@ const itemSchema = new mongoose.Schema(
       min: [0, "Discount cannot be negative"],
       max: [100, "Discount cannot exceed 100"],
     },
-
+    serialNumber: {
+      type: String,
+      required: [true, "Serial number is required"],
+      trim: true,
+    },
   },
   { timestamps: true }
 );
